@@ -113,3 +113,12 @@ Najbliżej odpadły: #11 księgowość (powtarzalny, ale 1–2 lata budowy), #14
 - [T] Przegląd PV śr. 380 zł (280–480 zł; cenauslug.pl, 6 ofert); przegląd pompy ciepła 400–600 zł brutto (800–1200 w aglomeracjach; muratordom.pl). Gwarancyjny serwis wymaga certyfikowanego instalatora (EUCERT). Brak cenników rocznych abonamentów.
 - [O] zakładając 450 zł/przegląd i koszt technika ~60% => ~180 zł marży; 15 tys. zł/mc = ok. 85 przeglądów miesięcznie (1000/rok) – wymaga bazy klientów po instalacjach z lat 2020–2024 (duża baza PV w PL, do zweryfikowania). Powtarzalny przychód, ale mała kwota na usługę i dojazdy.
 - Próg: niski/średni; kluczowe pozyskanie klientów (partnerstwa z instalatorami, wspólnotami).
+
+## #22 Pośrednictwo w robotach ziemnych / wynajem sprzętu z operatorem (podwykonawcy z maszynami)
+- [T] Stawki z operatorem 2026: minikoparka 140–200 zł/h (do 250 przy 2–3 t), koparko-ładowarka 180–260 zł/h, koparka kołowa 15–18 t 260–350 zł/h, spycharka 190–350 zł/h (kb.pl, muratordom.pl, cenauslug.pl; netto/brutto mieszane). Brak danych o stawkach podwykonawców i marży pośrednika.
+- [O] gdyby pośrednik brał 20–25% (ok. 40–55 zł/h) na koparko-ładowarce 220 zł/h => 300 mth/mc = 12–16,5 tys. zł. Wymaga skali: ok. 2–3 maszyny pracujące pełny etat u klientów. Sezonowość (zima).
+- Próg: niski kapitałowo (bez własnych maszyn), sprzedaż do wykonawców domów i firm budowlanych; ryzyko: rozliczenia paliwa/mth, spory o godziny.
+
+## #23 Biuro tłumaczeń (freelancerzy jako podwykonawcy)
+- [T] Klient płaci: zwykłe EN/DE/FR 33–50 zł/str.; przysięgłe EN/DE 35–55 zł/str.; rzadkie języki 100–150 zł/str. Freelancer w agencjach: 25–45 zł (zwykły), 50–90 zł (specjalistyczny); bezpośrednio 60–120 zł (freenance.io, cenauslug.pl, kb.pl). Marży PL biur nie znaleziono.
+- [O] marża ~8–15 zł/str. (zwykłe) lub 20–30 zł/str. (specjalistyczne/rzadkie języki); 15 tys. zł = ok. 700–1500 stron/mc. AI-tłumaczenie obniża ceny; wąska nisza (prawo, medycyna, rzadkie języki, B2B z UE) ma sens. Niski priorytet jako samodzielne źródło.
