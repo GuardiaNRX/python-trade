@@ -87,3 +87,13 @@ Start: 2026-11-28 02:20 (Europe/Warsaw). Dane: [T]=źródło, [O]=moje oszacowan
 ## #18 Fulfillment / 3PL dla e-commerce
 - [T] Brak cenników w wynikach: wycena zależy od liczby zamówień, wolumenu, zapasów; opłata wdrożeniowa standardem; >65% kosztów to personel i magazyn (źródło komercyjne, niezweryfikowane) – cenauslug.pl, trans.info.
 - [O] bez danych cenowych nie da się policzyć marży; model kapitałochłonny (magazyn, WMS). Niski priorytet; wersja lekka: pośrednik dla sprzedawców i partnerów 3PL (prowizja), do zbadania osobno.
+
+=====================================================================
+## PODSUMOWANIE nr 1 (planowo 5:45; wykonane z opóźnieniem ok. 08:30 – zadania cron zniknęły po przerwie sesji)
+Seria: leady #1–#18. TOP 5 do dalszej analizy:
+1. #9 Rekrutacja IT (success fee 20–35% rocznej pensji; 1 placement ≈ 24 tys. zł po podziale) – najwyższa marża na transakcję, niski kapitał.
+2. #1 Generalny wykonawca remontów (1500–5500 zł/m²; 10–20% marży = 12,5–25 tys./projekt) – największy popyt, średni próg.
+3. #15 Doradztwo dotacyjne (fee 5–15% dotacji + 2–10 tys. wstępnie) – niski kapitał, duża wariancja.
+4. #7 Strony/sklepy WWW przez freelancerów (śr. 10,8 tys. zł strona; 25 tys. projekt => ok. 8,75 tys. marży) – szybki start + SLA.
+5. #5 Spedycja (spedycje deklarują 6–20% marży – Transcash.eu) – skala, ale ryzyko płatności do 120 dni.
+Najbliżej odpadły: #11 księgowość (powtarzalny, ale 1–2 lata budowy), #14 nearshoring IT (brak danych o stawkach), #16 eventy.
