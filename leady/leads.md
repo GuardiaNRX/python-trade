@@ -63,3 +63,13 @@ Start: 2026-11-28 02:20 (Europe/Warsaw). Dane: [T]=źródło, [O]=moje oszacowan
 - [T] Koszenie 0,5–0,8 zł/m² (kosiarka), 1,2–1,5 zł/m² (kosa), śr. ~1–2 zł/m² (Muratordom, kb.pl). Dane dla klienta indywidualnego, brak danych dla wspólnot/przetargów, brak marż. Sezonowość (kwiecień–październik). Niski priorytet.
 
 --- Status: 13 leadów na 02:40; najmocniejsze liczbowo: #9 rekrutacja, #1 remonty, #7 WWW/e-commerce, #5 spedycja, #11 księgowość.
+
+## #14 Nearshoring / outsourcing programistów dla klientów z DE/UE
+- [T] Klienci oszczędzają 30–50% kosztów vs Europa Zachodnia (deklaracja dostawcy, innowise/nortal – bez metodyki); rynek IT outsourcingu PL >10 mld USD, >600 tys. programistów. Polska nie jest już najtańsza w regionie. Brak konkretnych stawek i marż body leasingu w wynikach.
+- [O] marża pośrednika 15–25% stawki; przy stawce 45 EUR/h i 160 h = 7,2 tys. EUR/mc/programistę, marża 15% ≈ 1,1 tys. EUR (~4,6 tys. zł) => 4 programistów na 15–20 tys. zł. Wymaga weryfikacji stawek (CEE IT Salaries Guide).
+- Ryzyko: prawo niemieckie (AÜG, pozorna umowa o dzieło) – konsultacja prawna konieczna. Próg: średni; sprzedaż zagraniczna jest trudna.
+
+## #15 Doradztwo dotacyjne (pisanie wniosków, KPO/FE) z podwykonawcami-pisarzami
+- [T] Opłata wstępna 2–10 tys. zł netto + success fee 5–15% dotacji (katalog usług/cenauslug.pl – orientacyjnie); Grant Thornton: ryczałt za nabór + success fee od dofinansowania.
+- [O] Dotacja 500 tys. zł × 8% = 40 tys. zł fee + opłata wstępna 5 tys.; po kosztach pisarza (~30%) i prawdopodobieństwie sukcesu (~30–40%) ok. 1 wygrany wniosek na kwartał = 15 tys./mc. Wysoka wariancja; potrzeba znajomości aktualnych naborów.
+- Próg: niski kapitałowo, wysokie kompetencje merytoryczne (podwykonawcy). Silny kandydat jako łącznik.
