@@ -1,0 +1,65 @@
+# Leady zarobkowe (15-20 tys. zł/mc zysku, model delegujący)
+Start: 2026-11-28 02:20 (Europe/Warsaw). Dane: [T]=źródło, [O]=moje oszacowanie.
+
+## #1 Generalny wykonawca remontów mieszkań (koordynator podwykonawców)
+- [T] Remont generalny 2026: 1500–5500 zł/m² (śr. standard 1600–3500) – kb.pl, muratordom.pl; rezerwa 5–15%; GW bierze wyższą marżę za zarządzanie.
+- [O] Mieszkanie 50 m² × ~2500 zł = ~125 tys. zł obrotu; marża koordynacji 10–20% = 12,5–25 tys. zł/projekt.
+- [O] 1–2 projekty/mc równolegle (każdy 6–10 tyg.) => 15–20 tys. zł/mc.
+- Próg wejścia: średni (zaufani podwykonawcy, kosztorysy, ubezpieczenie OC, cash flow na materiały). Ryzyko: reklamacje, terminy.
+
+## #2 Firma sprzątająca biura (kontrakty cykliczne, zespoły podwykonawców)
+- [T] Duże biura 3–6 zł netto/m²; godzina zlecenia nieregularnego 35–50 zł netto (kb.pl, cenniki 2026). Umowy cykliczne SLA = stały przychód.
+- Brak twardych danych o marży (nie znaleziono). [O] kontrakt 3000 m² × 4,5 zł = 13,5 tys./mc obrotu; marża 15–25% => 2–3,4 tys./kontrakt => ok. 6 kontraktów na 15–20 tys.
+- Próg wejścia: niski. Ale marże niskie, presja cenowa, rotacja. Ocena wstępna: słaby kandydat dopóki brak danych.
+
+## #3 Agencja pracy tymczasowej / outsourcing pracowników
+- [T] Marże brutto 15–25% stawki rozliczeniowej typowe dla branży (accessfinancial, glosariusz – nie źródło urzędowe). Płaca minimalna 2026: 4806 zł brutto, 31,40 zł/h zlecenie (Bezprawnik).
+- [O] bill rate 40 zł/h, marża 15% = 6 zł/h => ~960 zł/pracownika/mc; 20 pracowników ≈ 19 tys. brutto przed kosztami własnymi.
+- Próg wejścia: rejestr KRAZ, kapitał obrotowy (wypłaty przed wpływami), regulacje (legalność zatrudnienia cudzoziemców). Brak danych o rentowności PL – do sprawdzenia (PZPA, KRAZ, GUS).
+
+## #4 Generalny wykonawca instalacji fotowoltaicznych (podwykonawcy montażu)
+- [T] 10 kW: 38–52 tys. zł brutto (muratordom), 44,3 tys. za 9,9 kWp z falownikiem hybrydowym (globenergia); podział ceny: 65% komponenty, 25% robocizna, 10% projekt+marża (cenauslug). Marża brutto 30–40% (surgepv – blog firmowy, słabo zweryfikowane).
+- [O] przy marży 10% z ~45 tys. = ~4,5 tys./instalacja => 4 instalacje/mc ≈ 18 tys.; przy 30% mniej instalacji. Wymaga weryfikacji popytu 2026 (zmiany w dopłatach/net-billing) – NIE sprawdzone.
+- Próg wejścia: średni (uprawnienia SEP po stronie podwykonawców, relacje z hurtownią, sprzedaż B2C kosztowna).
+
+## #5 Spedycja drogowa (pośrednik między klientem a przewoźnikiem)
+- [T] Spedycje częściej deklarują marże 6–20% (Transcash.eu / Finansowy Indeks Branży TSL 2025 via trans.info); marża netto polskich przewoźników 4,2% w 2025 (Eurowag). Spedytor zarabia na różnicy stawek (cenauslug).
+- [O] średni fracht 5 tys. zł, marża 12% = 600 zł/zlecenie; 30 zleceń/mc ≈ 18 tys. brutto. Przy tej samej marży 15 tys. zł = 25 zleceń.
+- Próg wejścia: niski formalnie (licencja nie dla spedycji, ale OC spedytora, giełdy TIMOCOM/Trans.eu), ryzyko: terminy płatności do 120 dni (trans.info), niewypłacalni klienci. Wymaga kapitału obrotowego.
+
+## #6 Agencja performance/white label (Meta/Google Ads – freelancerzy jako wykonawcy)
+- [T] Model: abonament + prowizja od budżetu reklamowego 5–20% (cenauslug.pl; napoleoncat.com – źródła rozbieżne). Na Useme są zlecenia „white label” (agencje szukają partnerów po stawkach partnerskich).
+- Brak twardych stawek freelancerów Meta Ads w Polsce w wynikach. [O] 8 klientów × 2,5 tys. zł abonamentu = 20 tys. przychodu; koszt freelancera ~50–60% => zysk 8–10 tys.; potrzeba ~15 klientów.
+- Próg: niski. Ryzyko: churn klientów, odpowiedzialność za wyniki, RODO.
+
+## #7 Software house / sklepy e-commerce przez freelancerów
+- [T] Strona WWW śr. 10,8 tys. zł netto (Oferteo, zakres 7–14,6 tys.); sklep niestandardowy: kilka–kilkadziesiąt tys.; freelancer ~100–115 zł/h (Freenance – wyliczenie autora, nie średnia).
+- [O] projekt 25 tys. zł, koszt wykonawców 65% => 8,75 tys. marży; 2 projekty/mc ≈ 17,5 tys. Utrzymanie (SLA) daje przychód cykliczny.
+- Próg: niski/średni; główne wyzwanie – sprzedaż (pozyskanie 2 projektów/mc) i kontrola jakości.
+
+## #8 Zarządzanie najmem krótkoterminowym (Airbnb/Booking) – zespół sprzątający + obsługa
+- [T] Opłata zarządcy 20–30% wartości rezerwacji (PriceLabs, źródło komercyjne); regulacje najmu krótkoterminowego zaostrzane (UE od 20.05.2026, lokalne zezwolenia).
+- [O] przy 60 tys. zł/rok brutto z apartamentu i 20% = 12 tys./rok/obiekt = 1 tys./mc przychodu; po kosztach (sprzątanie jest zwykle refakturowane) zysk ~500–700 zł/obiekt/mc => 25–35 obiektów na 15–20 tys. Dużo pracy operacyjnej.
+- Próg: niski kapitałowo, wysoki operacyjnie; ryzyko regulacyjne.
+
+## #9 Rekrutacja / headhunting (success fee) z siecią freelancerów-rekruterów
+- [T] Success fee 20–35% rocznego wynagrodzenia brutto (executive search, cenauslug.pl); wg Hays 82% firm IT planuje rekrutacje w 2026. Brak danych o zarobkach freelancerów-rekruterów.
+- [O] kandydat IT 20 tys. zł/mc brutto => 240 tys. rocznie; fee 20% = 48 tys. zł/placement; podział z rekruterem 50% => ~24 tys. marży. Wystarczy 1 placement co miesiąc–dwa.
+- Próg: niski kapitałowo; wysoka zmienność dochodu, długi cykl sprzedaży, gwarancja zwrotu fee. Silny kandydat pod względem liczb.
+
+## #10 Agencja opiekunek (Niemcy) – ODRADZAM jako priorytet
+- [T] Brak wiarygodnej marży agencji; money.pl (kontrola NIK) opisuje, że z płatności rodziny pokrywane są pensja, dojazdy i prowizja niemieckiego partnera; relacje opiekunek mówią o oddawaniu agencji dużej części. Jedna anegdota, nie dane rynkowe.
+- Ryzyko prawne/wizerunkowe wysokie (kontrole, warunki pracy, A1/delegowanie). Zostawiam jako niski priorytet.
+
+## #11 Biuro rachunkowe (outsourcing księgowych)
+- [T] Pełna księgowość 700–1200 zł/mc (cenauslug.pl 2026); spółka 600–1500 zł (do 20 dok.), 2000–5000+ zł (50–100 dok.). Brak danych o rentowności.
+- [O] 40 klientów × 1000 zł = 40 tys. przychodu; przy marży 35–40% (księgowi na UoP/B2B) ≈ 14–16 tys. zysku. Budowa portfela zajmuje 1–2 lata, ale przychód powtarzalny i sprzedawalny.
+- Próg: średni (wymagane OC, pozyskanie klientów; księgowość to zawód regulowany tylko częściowo – certyfikat nie jest obowiązkowy dla biura, ale zakres usług wymaga wpisu w OC).
+
+## #12 BPO / outsourcing obsługi klienta (zespół agentów)
+- [T] Średnia płaca call center ok. 45 zł/h (Jooble – agregat); stawki dostawców BPO w PL: <25 do 25–49 USD/h (Goodfirms, niejasne czy to stawka dla klienta); rotacja 2–5%/mc (Simply Contact). Brak danych o marży. Niski priorytet – kapitałochłonne, rynek skonsolidowany.
+
+## #13 Utrzymanie zieleni / koszenie (brygady)
+- [T] Koszenie 0,5–0,8 zł/m² (kosiarka), 1,2–1,5 zł/m² (kosa), śr. ~1–2 zł/m² (Muratordom, kb.pl). Dane dla klienta indywidualnego, brak danych dla wspólnot/przetargów, brak marż. Sezonowość (kwiecień–październik). Niski priorytet.
+
+--- Status: 13 leadów na 02:40; najmocniejsze liczbowo: #9 rekrutacja, #1 remonty, #7 WWW/e-commerce, #5 spedycja, #11 księgowość.
