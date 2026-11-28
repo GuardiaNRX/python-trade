@@ -73,3 +73,8 @@ Start: 2026-11-28 02:20 (Europe/Warsaw). Dane: [T]=źródło, [O]=moje oszacowan
 - [T] Opłata wstępna 2–10 tys. zł netto + success fee 5–15% dotacji (katalog usług/cenauslug.pl – orientacyjnie); Grant Thornton: ryczałt za nabór + success fee od dofinansowania.
 - [O] Dotacja 500 tys. zł × 8% = 40 tys. zł fee + opłata wstępna 5 tys.; po kosztach pisarza (~30%) i prawdopodobieństwie sukcesu (~30–40%) ok. 1 wygrany wniosek na kwartał = 15 tys./mc. Wysoka wariancja; potrzeba znajomości aktualnych naborów.
 - Próg: niski kapitałowo, wysokie kompetencje merytoryczne (podwykonawcy). Silny kandydat jako łącznik.
+
+## #16 Agencja eventowa (eventy firmowe, wesela – podwykonawcy: catering, technika, obsługa)
+- [T] Agencje pobierają % od całości budżetu albo ryczałt za zarządzanie projektem; mają zniżki w hotelach/wypożyczalniach; płatności B2B odroczone 30–90 dni (cenauslug.pl). Typowy budżet cateringu 1200 zł (200–3500) – oferteo, ogłoszeniowe. Brak danych o marżach.
+- [O] event firmowy 100 os. × 400 zł = 40 tys. zł obrotu, prowizja 15–20% = 6–8 tys. zł; 2–3 eventy/mc => 15–20 tys. Sezonowość (grudzień, wrzesień–czerwiec), sprzedaż B2B kluczowa.
+- Próg: niski kapitałowo, wysoki relacyjnie; odroczone płatności.
