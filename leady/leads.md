@@ -97,3 +97,14 @@ Seria: leady #1–#18. TOP 5 do dalszej analizy:
 4. #7 Strony/sklepy WWW przez freelancerów (śr. 10,8 tys. zł strona; 25 tys. projekt => ok. 8,75 tys. marży) – szybki start + SLA.
 5. #5 Spedycja (spedycje deklarują 6–20% marży – Transcash.eu) – skala, ale ryzyko płatności do 120 dni.
 Najbliżej odpadły: #11 księgowość (powtarzalny, ale 1–2 lata budowy), #14 nearshoring IT (brak danych o stawkach), #16 eventy.
+
+##### SERIA 2 (od 5:50; leady zebrane od ok. 08:35) #####
+
+## #19 Agent zakupowy / import B2B z Chin dla polskich firm
+- [T] Prowizja agenta sourcingowego typowo 5–10% wartości zamówienia (3–15% w skrajnych źródłach), maleje przy większych zamówieniach; część agentów bierze ryczałt (źródła: strony firm sourcingowych – stronnicze). Brak danych o marży polskiego importera/hurtu.
+- [O] 15 tys. zł/mc przy prowizji 7% = ok. 215 tys. zł zakupów/mc przez Ciebie (np. 4–5 stałych klientów po ~50 tys. zł). Prowizję przejmuje lokalny agent w Chinach (podwykonawca), Ty łączysz klienta + kontrola jakości. Model import-na-własny-rachunek daje wyższą marżę, ale wymaga kapitału i ponosi ryzyko towaru.
+- Próg: niski (prowizja) / średni (własny import: cło, VAT, certyfikaty CE, zwroty). Ryzyko: jakość, spory, kurs USD.
+
+## #20 Doradztwo ESG / raportowanie VSME dla MŚP w łańcuchach dostaw
+- [T] Omnibus I (luty 2026) mocno zawęził CSRD: nienotowane MŚP nie mają obowiązku raportowania, ale duże firmy mogą żądać danych w łańcuchu wartości; dobrowolny standard VSME rośnie (KPMG, Crowe, MF). Brak kwot za usługi.
+- [O] Popyt osłabiony regulacyjnie (obowiązek zniesiony dla większości), więc rynek mniejszy niż w 2024. Niski priorytet do czasu danych cenowych.
