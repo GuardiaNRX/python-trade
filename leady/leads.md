@@ -78,3 +78,12 @@ Start: 2026-11-28 02:20 (Europe/Warsaw). Dane: [T]=źródło, [O]=moje oszacowan
 - [T] Agencje pobierają % od całości budżetu albo ryczałt za zarządzanie projektem; mają zniżki w hotelach/wypożyczalniach; płatności B2B odroczone 30–90 dni (cenauslug.pl). Typowy budżet cateringu 1200 zł (200–3500) – oferteo, ogłoszeniowe. Brak danych o marżach.
 - [O] event firmowy 100 os. × 400 zł = 40 tys. zł obrotu, prowizja 15–20% = 6–8 tys. zł; 2–3 eventy/mc => 15–20 tys. Sezonowość (grudzień, wrzesień–czerwiec), sprzedaż B2B kluczowa.
 - Próg: niski kapitałowo, wysoki relacyjnie; odroczone płatności.
+
+## #17 Zarządzanie wspólnotami mieszkaniowymi (administracja + podwykonawcy: sprzątanie, konserwacja)
+- [T] Wynagrodzenie zarządcy 1–3 zł/m² (poradnik bez roku/metodologii); stawkę ustala uchwała wspólnoty; obowiązkowego rejestru/licencji zarządców brak (money.pl 08.2026 – projekt Centralnego Rejestru Zarządców).
+- [O] przy 2 zł/m² i 5 tys. m² w zarządzie = 10 tys. zł/mc przychodu; marża po kosztach administracji ~30–40% => 3–4 tys. zł. Do 15–20 tys. potrzeba ok. 25 tys. m² (ok. 450–500 mieszkań). Dochód + prowizje od remontów (do zweryfikowania).
+- Próg: niski formalnie, długie pozyskiwanie wspólnot (uchwały), rośnie nadzór. Słabszy kandydat, ale przychód powtarzalny.
+
+## #18 Fulfillment / 3PL dla e-commerce
+- [T] Brak cenników w wynikach: wycena zależy od liczby zamówień, wolumenu, zapasów; opłata wdrożeniowa standardem; >65% kosztów to personel i magazyn (źródło komercyjne, niezweryfikowane) – cenauslug.pl, trans.info.
+- [O] bez danych cenowych nie da się policzyć marży; model kapitałochłonny (magazyn, WMS). Niski priorytet; wersja lekka: pośrednik dla sprzedawców i partnerów 3PL (prowizja), do zbadania osobno.
