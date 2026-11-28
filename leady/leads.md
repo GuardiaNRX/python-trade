@@ -108,3 +108,8 @@ Najbliżej odpadły: #11 księgowość (powtarzalny, ale 1–2 lata budowy), #14
 ## #20 Doradztwo ESG / raportowanie VSME dla MŚP w łańcuchach dostaw
 - [T] Omnibus I (luty 2026) mocno zawęził CSRD: nienotowane MŚP nie mają obowiązku raportowania, ale duże firmy mogą żądać danych w łańcuchu wartości; dobrowolny standard VSME rośnie (KPMG, Crowe, MF). Brak kwot za usługi.
 - [O] Popyt osłabiony regulacyjnie (obowiązek zniesiony dla większości), więc rynek mniejszy niż w 2024. Niski priorytet do czasu danych cenowych.
+
+## #21 Serwis i przeglądy PV / pomp ciepła (sieć techników jako podwykonawcy, abonamenty)
+- [T] Przegląd PV śr. 380 zł (280–480 zł; cenauslug.pl, 6 ofert); przegląd pompy ciepła 400–600 zł brutto (800–1200 w aglomeracjach; muratordom.pl). Gwarancyjny serwis wymaga certyfikowanego instalatora (EUCERT). Brak cenników rocznych abonamentów.
+- [O] zakładając 450 zł/przegląd i koszt technika ~60% => ~180 zł marży; 15 tys. zł/mc = ok. 85 przeglądów miesięcznie (1000/rok) – wymaga bazy klientów po instalacjach z lat 2020–2024 (duża baza PV w PL, do zweryfikowania). Powtarzalny przychód, ale mała kwota na usługę i dojazdy.
+- Próg: niski/średni; kluczowe pozyskanie klientów (partnerstwa z instalatorami, wspólnotami).
