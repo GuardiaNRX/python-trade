@@ -167,3 +167,13 @@ Seria 2 (od 5:50): leady #19–#23 – tylko 5, więc wszystkie wchodzą do zest
 - [T] Prowizje marketplace: Allegro ok. 2–17% netto, Amazon 1–45% + 8–15% usługi (Shoper); reklama często większa niż prowizja, efektywny koszt 20–25% (ifirma); agencje: opłata stała + 5–15% budżetu reklamowego (cenauslug.pl); zlecenia na Useme: prowadzenie kont, obsługa klienta, 100–120 h/mc na zleceniu (Indeed). Brak standardowej prowizji zarządzania 10–20% w źródłach.
 - [O] 10 klientów × (2 tys. zł abonament + 5% obrotu przy 40 tys. zł/mc = 2 tys.) = 40 tys. przychodu; koszt operatorów 55–60% => 16–18 tys. zysku. Podobny do #6 i #7; przewaga: powtarzalny przychód i skalowanie operatorami (tani personel, zdalnie).
 - Próg: niski; kluczowe są referencje i sprzedaż.
+
+## #31 Agencja szkoleniowa B2B (eksperci/trenerzy jako podwykonawcy)
+- [T] Doświadczony trener B2B od ok. 2500 zł/dzień; dniówka szkoleniowa 3000–7000 zł, ryczałt 3500–8000 zł; Warszawa 5500–8000, duże miasta 4500–6500 zł; wynagrodzenie trenera ok. 45% struktury kosztów (cenauslug.pl – komercyjny portal, widełki niespójne). Jeden wpis PARP: szkolenie 14 640 zł brutto (ok. 99 zł/h).
+- [O] Jeśli trener = ok. 45% ceny, a koszty organizacji (sala, materiały, sprzedaż) 15–20%, to marża organizatora ok. 30–35%; szkolenie za 8 tys. zł => ok. 2,4–2,8 tys. zł zysku; 15–20 tys. zł = 6–8 szkoleń/mc. Dodatkowo dofinansowania (BUR/KFS) zwiększają popyt, ale wymagają wpisu do rejestru usług – do weryfikacji.
+- Próg: niski kapitałowo; główna praca to sprzedaż B2B (HR/L&D) i pozyskanie trenerów. Rozsądny kandydat.
+
+## #32 Biuro nieruchomości / pośrednictwo (sieć agentów)
+- [T] Prowizja 2–3% (czasem 2–5%) ceny netto + 23% VAT, zwykle od każdej ze stron; płatna po akcie notarialnym; agent po 2–3 latach 7–12 tys. zł brutto/mc (freenance.io, rynekpierwotny.pl, finwire.pl, wynagrodzenia.pl). Brak danych o typowym podziale prowizji biuro/agent.
+- [O] mieszkanie 700 tys. zł × 2,5% = 17,5 tys. zł prowizji (netto) od jednej strony; przy udziale biura 30–40% = 5–7 tys. zł/transakcja; 15–20 tys. zł = 3 transakcje/mc przez sieć 6–10 agentów. Rynek cykliczny (stopy %, popyt), licencji nie wymaga, ale wymaga OC.
+- Próg: niski/średni; rekrutacja i utrzymanie agentów, marka/portal. Rozsądny kandydat do dalszej analizy (podobna logika do #9).
