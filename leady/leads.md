@@ -148,3 +148,12 @@ Seria 2 (od 5:50): leady #19–#23 – tylko 5, więc wszystkie wchodzą do zest
 - [T] Dom po budowie: śr. 14 zł/m² (12–18; cenauslug.pl), 8–12 zł/m² w Krakowie (Muratordom), po remoncie 6–12 zł/m² (kb.pl) lub 15–35 zł/m² (portale-kalkulatory); większe powierzchnie taniej. Brak danych o stawkach B2B dla deweloperów.
 - [O] mieszkanie 60 m² × 10 zł = 600 zł; koszt zespołu 2 os. ~60–65% => ok. 200–240 zł marży/zlecenie; 15 tys. zł = 65–75 zleceń/mc, czyli ok. 3 dziennie – nierealne bez kontraktów hurtowych (deweloperzy: osiedla 100+ lokali). Kontrakt na 100 mieszkań × 600 zł = 60 tys. obrotu, ~20 tys. marży jednorazowo – tu leży potencjał. Lead sensowny jako dodatek do #1 (remonty).
 - Próg: niski; kluczowa sprzedaż do deweloperów i GW.
+
+## #27 Vending (sieć automatów z obsługą zlecaną na zewnątrz)
+- [T] Automat: nowy gorące napoje 9–14 tys. zł, snack/glass front 11–20 tys. zł (superbiz.se.pl), szeroko 5–30 tys. (freenance.io); śr. obrót ok. 2000 zł/mc (Wiadomości Handlowe); rekordy >3000 zł/mc (rp.pl); czynsz za lokalizację 350–500 zł (biurowce 100–150 zł) wg Forbes; zysk netto dzienny 20–80 zł wg freenance.io. Ryzyka: fiskalizacja, opłaty za kubki, Żabka w szkołach od 09.2026.
+- [O] realny zysk netto 400–1000 zł/automat/mc => 15–20 tys. = 20–35 automatów (inwestycja 250–500 tys. zł) + obsługa (uzupełnianie) przez podwykonawcę 20–30% zysku. Zwrot 2–4 lata. Model kapitałowy, nie „pracowy”; do 15 tys. zł zajmie rok+.
+- Priorytet niski względem celu (wysoki próg kapitałowy).
+
+## #28 Opieka domowa nad seniorami w PL (zespół opiekunów, nie wyjazdy do DE)
+- [T] Opieka godzinowa ok. 30 zł/h brutto, wizyta 3 h = 85–120 zł, 4 h = 120–150 zł (kb.pl); stawka opiekuna 31,40 zł/h (oferta pracy Zawiercie – rocketjobs.pl); dzienny pobyt w placówce 180–300 zł. MOPS-y finansują część usług. Brak marż agencji/franczyz w wynikach.
+- [O] cena 40–45 zł/h dla klienta vs koszt pracodawcy opiekuna ok. 38–40 zł/h => marża brutto 3–10% – zbyt cienka; potencjał tylko przy cenach 55+ zł/h (premium, Warszawa) albo w modelu opieki całodobowej/DPS. Niski priorytet.
