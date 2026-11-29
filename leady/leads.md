@@ -157,3 +157,13 @@ Seria 2 (od 5:50): leady #19–#23 – tylko 5, więc wszystkie wchodzą do zest
 ## #28 Opieka domowa nad seniorami w PL (zespół opiekunów, nie wyjazdy do DE)
 - [T] Opieka godzinowa ok. 30 zł/h brutto, wizyta 3 h = 85–120 zł, 4 h = 120–150 zł (kb.pl); stawka opiekuna 31,40 zł/h (oferta pracy Zawiercie – rocketjobs.pl); dzienny pobyt w placówce 180–300 zł. MOPS-y finansują część usług. Brak marż agencji/franczyz w wynikach.
 - [O] cena 40–45 zł/h dla klienta vs koszt pracodawcy opiekuna ok. 38–40 zł/h => marża brutto 3–10% – zbyt cienka; potencjał tylko przy cenach 55+ zł/h (premium, Warszawa) albo w modelu opieki całodobowej/DPS. Niski priorytet.
+
+## #29 Handel pelletem/opałem (hurt/dystrybucja, transport zlecany)
+- [T] Ceny 2026: pellet certyfikowany ok. 2,2–2,5 tys. zł/t jesienią (RMF24); hurt: paleta ENplus A1 2250 zł brutto, odbiór własny 2099 zł (Muratordom, 28.08.2026); u producentów w regionach z tartakami 1150–1350 zł/t (kb.pl, 01.2026); UOKiK: średnia A1 ok. 1720 zł wiosną, od czerwca rośnie. Popyt wspiera „Czyste Powietrze” (ok. 0,5 mln t/rok). Brak danych o marżach i transporcie; źródła niespójne.
+- [O] rozrzut cen producent vs detal sięga kilkuset zł/t; przy marży 150–250 zł/t 15 tys. zł = 60–100 t/mc, w sezonie grzewczym (X–III) realne, poza sezonem słabo. Ryzyko: wahania cen (2023, 2026), zapasy, magazyn (kapitał ok. 150–250 tys. zł na 100 t zapasu), zmowy/UOKiK. Model sezonowy.
+- Priorytet: niski/średni.
+
+## #30 Zarządzanie sprzedażą e-commerce dla klientów (konta Allegro/Amazon/sklep, zespół operatorów)
+- [T] Prowizje marketplace: Allegro ok. 2–17% netto, Amazon 1–45% + 8–15% usługi (Shoper); reklama często większa niż prowizja, efektywny koszt 20–25% (ifirma); agencje: opłata stała + 5–15% budżetu reklamowego (cenauslug.pl); zlecenia na Useme: prowadzenie kont, obsługa klienta, 100–120 h/mc na zleceniu (Indeed). Brak standardowej prowizji zarządzania 10–20% w źródłach.
+- [O] 10 klientów × (2 tys. zł abonament + 5% obrotu przy 40 tys. zł/mc = 2 tys.) = 40 tys. przychodu; koszt operatorów 55–60% => 16–18 tys. zysku. Podobny do #6 i #7; przewaga: powtarzalny przychód i skalowanie operatorami (tani personel, zdalnie).
+- Próg: niski; kluczowe są referencje i sprzedaż.
