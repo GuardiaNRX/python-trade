@@ -122,3 +122,12 @@ Najbliżej odpadły: #11 księgowość (powtarzalny, ale 1–2 lata budowy), #14
 ## #23 Biuro tłumaczeń (freelancerzy jako podwykonawcy)
 - [T] Klient płaci: zwykłe EN/DE/FR 33–50 zł/str.; przysięgłe EN/DE 35–55 zł/str.; rzadkie języki 100–150 zł/str. Freelancer w agencjach: 25–45 zł (zwykły), 50–90 zł (specjalistyczny); bezpośrednio 60–120 zł (freenance.io, cenauslug.pl, kb.pl). Marży PL biur nie znaleziono.
 - [O] marża ~8–15 zł/str. (zwykłe) lub 20–30 zł/str. (specjalistyczne/rzadkie języki); 15 tys. zł = ok. 700–1500 stron/mc. AI-tłumaczenie obniża ceny; wąska nisza (prawo, medycyna, rzadkie języki, B2B z UE) ma sens. Niski priorytet jako samodzielne źródło.
+
+=====================================================================
+## PODSUMOWANIE nr 2 (planowo 10:50 dn. 28.11; wykonane z opóźnieniem 29.11 ok. 11:30 – sesja stała, zadania cron zniknęły)
+Seria 2 (od 5:50): leady #19–#23 – tylko 5, więc wszystkie wchodzą do zestawienia. Kolejność:
+1. #22 Pośrednictwo w robotach ziemnych/sprzęt z operatorem – twarde stawki rynkowe (180–260 zł/h koparko-ładowarka), ok. 300 mth/mc na 12–16,5 tys.; brak danych o stawkach podwykonawców (do weryfikacji telefonem).
+2. #19 Agent zakupowy/import B2B z Chin – prowizja 5–10%; ok. 215 tys. zł zakupów/mc przy 7%; najbardziej skalowalny, ale źródła stronnicze.
+3. #21 Serwis PV/pomp ciepła – przegląd 380 zł (PV), 400–600 zł (PC); ok. 85 przeglądów/mc; powtarzalne, ale drobne kwoty.
+4. #23 Biuro tłumaczeń – cienka marża (8–15 zł/str.), niszowe języki/specjalizacje lepsze; AI obniża ceny.
+5. #20 Doradztwo ESG – popyt zawężony przez Omnibus I; brak cen.
