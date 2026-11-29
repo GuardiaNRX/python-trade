@@ -131,3 +131,10 @@ Seria 2 (od 5:50): leady #19–#23 – tylko 5, więc wszystkie wchodzą do zest
 3. #21 Serwis PV/pomp ciepła – przegląd 380 zł (PV), 400–600 zł (PC); ok. 85 przeglądów/mc; powtarzalne, ale drobne kwoty.
 4. #23 Biuro tłumaczeń – cienka marża (8–15 zł/str.), niszowe języki/specjalizacje lepsze; AI obniża ceny.
 5. #20 Doradztwo ESG – popyt zawężony przez Omnibus I; brak cen.
+
+##### SERIA 3 (od 29.11 ok. 11:30) #####
+
+## #24 Agencja ochrony fizycznej (koncesja MSWiA; zespoły ochroniarzy)
+- [T] Cena dla klienta ok. 48–52 zł/h za ochroniarza bez broni (kb.pl, Warszawa 2026, niejasne kolumny); oferty w przetargach: 54–55,60 zł brutto/h (orzeczenia KIO/UZP). Skład ceny: składki pracodawcy, OC – przerzucane na klienta; duzi klienci negocjują niższe stawki.
+- [O] koszt pracodawcy ochroniarza przy płacy zbliżonej do minimalnej (4806 zł brutto) ≈ 5800+ zł/mc, tj. ok. 36 zł/h przy 160 h; cena 50 zł/h netto => marża brutto ok. 25–30% przed kosztami własnymi (nadzór, ubezpieczenie, umundurowanie) => realnie 5–12 zł/h => 15 tys. zł = 1500–3000 roboczogodzin = 10–20 etatów. Przetargi publiczne zjadają marżę (konkurencja ceną).
+- Próg: wysoki formalnie (koncesja, kwalifikowani pracownicy ochrony), niska marża. Niski/średni priorytet.
