@@ -138,3 +138,13 @@ Seria 2 (od 5:50): leady #19–#23 – tylko 5, więc wszystkie wchodzą do zest
 - [T] Cena dla klienta ok. 48–52 zł/h za ochroniarza bez broni (kb.pl, Warszawa 2026, niejasne kolumny); oferty w przetargach: 54–55,60 zł brutto/h (orzeczenia KIO/UZP). Skład ceny: składki pracodawcy, OC – przerzucane na klienta; duzi klienci negocjują niższe stawki.
 - [O] koszt pracodawcy ochroniarza przy płacy zbliżonej do minimalnej (4806 zł brutto) ≈ 5800+ zł/mc, tj. ok. 36 zł/h przy 160 h; cena 50 zł/h netto => marża brutto ok. 25–30% przed kosztami własnymi (nadzór, ubezpieczenie, umundurowanie) => realnie 5–12 zł/h => 15 tys. zł = 1500–3000 roboczogodzin = 10–20 etatów. Przetargi publiczne zjadają marżę (konkurencja ceną).
 - Próg: wysoki formalnie (koncesja, kwalifikowani pracownicy ochrony), niska marża. Niski/średni priorytet.
+
+## #25 Transport niemedyczny osób z niepełnosprawnościami (kontrakty gminne/miejskie, flota podwykonawców)
+- [T] Miasta zlecają to w kontraktach wieloletnich (Warszawa: umowa CUS 2026–2029; Katowice, powiat piaseczyński/Konstancin – usługa door-to-door odnowiona 04.2026); NFZ pokrywa 40% kosztów w transporcie częściowo refundowanym (pacjent.gov.pl). Brak stawek za km i marży w wynikach.
+- [O] Rynek oparty na przetargach (wymaga pojazdów dostosowanych, kierowców, referencji) – marża zwykle niska–średnia; nie da się policzyć bez dokumentacji przetargowej (SWZ/CUS). Wersja pośrednicząca: operator dla kilku gmin z wynajętą flotą. Do zbadania osobno (BZP/ezamowienia).
+- Próg: wysoki (przetargi, flota, kwalifikacje). Priorytet niski, dopóki brak liczb.
+
+## #26 Sprzątanie powykonawcze po budowie/remoncie (zespoły + kontrakty z deweloperami/GW)
+- [T] Dom po budowie: śr. 14 zł/m² (12–18; cenauslug.pl), 8–12 zł/m² w Krakowie (Muratordom), po remoncie 6–12 zł/m² (kb.pl) lub 15–35 zł/m² (portale-kalkulatory); większe powierzchnie taniej. Brak danych o stawkach B2B dla deweloperów.
+- [O] mieszkanie 60 m² × 10 zł = 600 zł; koszt zespołu 2 os. ~60–65% => ok. 200–240 zł marży/zlecenie; 15 tys. zł = 65–75 zleceń/mc, czyli ok. 3 dziennie – nierealne bez kontraktów hurtowych (deweloperzy: osiedla 100+ lokali). Kontrakt na 100 mieszkań × 600 zł = 60 tys. obrotu, ~20 tys. marży jednorazowo – tu leży potencjał. Lead sensowny jako dodatek do #1 (remonty).
+- Próg: niski; kluczowa sprzedaż do deweloperów i GW.
